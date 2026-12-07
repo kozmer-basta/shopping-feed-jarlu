@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T13:38:02+00:00",
-  "source_items": 6782,
-  "exported": 6488,
+  "generated_at": "2026-12-07T19:39:32+00:00",
+  "source_items": 6779,
+  "exported": 6487,
   "excluded_by_rules": 0,
-  "rejected": 294,
+  "rejected": 292,
   "warnings": 2,
   "problems": [
     {
@@ -582,11 +582,6 @@
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
     {
-      "item_id": "7939",
-      "level": "error",
-      "msg": "chýba povinné pole: brand → produkt vynechaný"
-    },
-    {
       "item_id": "7938",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
@@ -1048,11 +1043,6 @@
     },
     {
       "item_id": "19243",
-      "level": "error",
-      "msg": "chýba povinné pole: brand → produkt vynechaný"
-    },
-    {
-      "item_id": "19244",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
