@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:00:34+00:00",
+  "generated_at": "2026-12-19T05:15:40+00:00",
   "source_items": 7157,
   "exported": 6866,
   "excluded_by_rules": 0,
@@ -282,12 +282,12 @@
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
     {
-      "item_id": "13605",
+      "item_id": "13606",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
     {
-      "item_id": "13606",
+      "item_id": "13605",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
