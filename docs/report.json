@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T15:27:19+00:00",
-  "source_items": 7145,
-  "exported": 6841,
+  "generated_at": "2026-12-22T00:38:28+00:00",
+  "source_items": 7149,
+  "exported": 6849,
   "excluded_by_rules": 0,
-  "rejected": 304,
+  "rejected": 300,
   "warnings": 2,
   "problems": [
     {
@@ -277,12 +277,12 @@
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
     {
-      "item_id": "13605",
+      "item_id": "13606",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
     {
-      "item_id": "13606",
+      "item_id": "13605",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
@@ -533,11 +533,6 @@
     },
     {
       "item_id": "7938",
-      "level": "error",
-      "msg": "chýba povinné pole: brand → produkt vynechaný"
-    },
-    {
-      "item_id": "7948",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
@@ -797,11 +792,6 @@
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
     {
-      "item_id": "20142",
-      "level": "error",
-      "msg": "chýba povinné pole: brand → produkt vynechaný"
-    },
-    {
       "item_id": "20141",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
@@ -947,11 +937,6 @@
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
     {
-      "item_id": "20150",
-      "level": "error",
-      "msg": "chýba povinné pole: brand → produkt vynechaný"
-    },
-    {
       "item_id": "20149",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
@@ -1023,11 +1008,6 @@
     },
     {
       "item_id": "19241",
-      "level": "error",
-      "msg": "chýba povinné pole: brand → produkt vynechaný"
-    },
-    {
-      "item_id": "19242",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
