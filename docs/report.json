@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T06:03:22+00:00",
-  "source_items": 7221,
-  "exported": 6918,
+  "generated_at": "2026-12-23T13:52:08+00:00",
+  "source_items": 7217,
+  "exported": 6914,
   "excluded_by_rules": 0,
   "rejected": 303,
   "warnings": 2,
@@ -128,6 +128,11 @@
     },
     {
       "item_id": "19154",
+      "level": "error",
+      "msg": "chýba povinné pole: brand → produkt vynechaný"
+    },
+    {
+      "item_id": "19151",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
@@ -277,12 +282,12 @@
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
     {
-      "item_id": "13606",
+      "item_id": "13605",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
     {
-      "item_id": "13605",
+      "item_id": "13606",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
@@ -308,6 +313,11 @@
     },
     {
       "item_id": "7911",
+      "level": "error",
+      "msg": "chýba povinné pole: brand → produkt vynechaný"
+    },
+    {
+      "item_id": "7913",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
@@ -892,7 +902,7 @@
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
     {
-      "item_id": "20117",
+      "item_id": "20168",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
@@ -983,11 +993,6 @@
     },
     {
       "item_id": "19157",
-      "level": "error",
-      "msg": "chýba povinné pole: brand → produkt vynechaný"
-    },
-    {
-      "item_id": "19178",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
@@ -1123,11 +1128,6 @@
     },
     {
       "item_id": "19270",
-      "level": "error",
-      "msg": "chýba povinné pole: brand → produkt vynechaný"
-    },
-    {
-      "item_id": "19271",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
