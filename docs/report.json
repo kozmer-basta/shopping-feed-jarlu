@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T06:33:10+00:00",
-  "source_items": 6387,
-  "exported": 6088,
+  "generated_at": "2026-12-30T19:34:41+00:00",
+  "source_items": 6331,
+  "exported": 6035,
   "excluded_by_rules": 0,
-  "rejected": 299,
+  "rejected": 296,
   "warnings": 2,
   "problems": [
     {
@@ -437,11 +437,6 @@
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
     {
-      "item_id": "8060",
-      "level": "error",
-      "msg": "chýba povinné pole: brand → produkt vynechaný"
-    },
-    {
       "item_id": "8059",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
@@ -548,11 +543,6 @@
     },
     {
       "item_id": "7941",
-      "level": "error",
-      "msg": "chýba povinné pole: brand → produkt vynechaný"
-    },
-    {
-      "item_id": "7940",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
@@ -872,11 +862,6 @@
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
     {
-      "item_id": "20158",
-      "level": "error",
-      "msg": "chýba povinné pole: brand → produkt vynechaný"
-    },
-    {
       "item_id": "20122",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
@@ -893,11 +878,6 @@
     },
     {
       "item_id": "20162",
-      "level": "error",
-      "msg": "chýba povinné pole: brand → produkt vynechaný"
-    },
-    {
-      "item_id": "20159",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
@@ -1037,11 +1017,6 @@
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
     {
-      "item_id": "19244",
-      "level": "error",
-      "msg": "chýba povinné pole: brand → produkt vynechaný"
-    },
-    {
       "item_id": "19245",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
@@ -1068,6 +1043,11 @@
     },
     {
       "item_id": "19252",
+      "level": "error",
+      "msg": "chýba povinné pole: brand → produkt vynechaný"
+    },
+    {
+      "item_id": "19253",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
@@ -1233,6 +1213,11 @@
     },
     {
       "item_id": "19144",
+      "level": "error",
+      "msg": "chýba povinné pole: brand → produkt vynechaný"
+    },
+    {
+      "item_id": "19145",
       "level": "error",
       "msg": "chýba povinné pole: brand → produkt vynechaný"
     },
